@@ -20,9 +20,8 @@ public abstract class AbstractContainerScreenMixin {
     @Shadow protected int topPos;
     @Shadow @Final protected AbstractContainerMenu menu;
 
-    @Inject(method = "extractRenderState", at = @At("TAIL"))
-    private void gamingeverything$renderGamingContainerFrame(GuiGraphicsExtractor graphics, int mouseX, int mouseY,
-                                                              float partialTick, CallbackInfo ci) {
+    @Inject(method = "extractContents", at = @At("TAIL"))
+    private void gamingeverything$renderGamingContainerFrame(GuiGraphicsExtractor graphics, CallbackInfo ci) {
         GamingGuiRenderer.renderContainerFrame(graphics, leftPos, topPos, imageWidth, imageHeight);
         for (Slot slot : menu.slots) {
             if (slot.isActive()) {

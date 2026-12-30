@@ -15,7 +15,7 @@ displayTest="IGNORE_ALL_VERSION"
 modId="neoforge"
 type="required"
 versionRange="${neoforge_version_range}"
-ordering="NONE"
+ordering="AFTER"
 side="CLIENT"
 
 [[dependencies.${mod_id}]]

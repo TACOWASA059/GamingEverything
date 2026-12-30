@@ -12,6 +12,7 @@ No server installation is required. Press **G** in game, or run **`/gaming`**, t
 | 1.21.1 | Yes | Yes | Yes |
 | 26.2 | Yes | No | Yes |
 | 26.3 | Yes | No | Yes |
+| 26.4 – 26.4.1 | Yes | No | Yes |
 
 Use a jar whose Minecraft version and mod loader exactly match your instance.
 

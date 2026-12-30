@@ -8,3 +8,4 @@ out/
 **/.fabric/
 **/.cache/
 release-artifacts/
+jars/

@@ -71,25 +71,25 @@ public abstract class EnvironmentAttributeSystemMixin {
     }
 
     private static Vector3f gamingeverything$blend(Vector3fc base, Vector3f rainbow, float amount) {
-        float r = Mth.clamp(Mth.lerp(amount, base.x(), rainbow.x()), 0.0F, 1.0F);
-        float g = Mth.clamp(Mth.lerp(amount, base.y(), rainbow.y()), 0.0F, 1.0F);
-        float b = Mth.clamp(Mth.lerp(amount, base.z(), rainbow.z()), 0.0F, 1.0F);
+        float r = Math.clamp(Mth.lerp(amount, base.x(), rainbow.x()), 0.0F, 1.0F);
+        float g = Math.clamp(Mth.lerp(amount, base.y(), rainbow.y()), 0.0F, 1.0F);
+        float b = Math.clamp(Mth.lerp(amount, base.z(), rainbow.z()), 0.0F, 1.0F);
         return new Vector3f(r, g, b);
     }
 
     private static Vector4f gamingeverything$blend(Vector4fc base, Vector3f rainbow, float amount, boolean preserveAlpha) {
-        float r = Mth.clamp(Mth.lerp(amount, base.x(), rainbow.x()), 0.0F, 1.0F);
-        float g = Mth.clamp(Mth.lerp(amount, base.y(), rainbow.y()), 0.0F, 1.0F);
-        float b = Mth.clamp(Mth.lerp(amount, base.z(), rainbow.z()), 0.0F, 1.0F);
+        float r = Math.clamp(Mth.lerp(amount, base.x(), rainbow.x()), 0.0F, 1.0F);
+        float g = Math.clamp(Mth.lerp(amount, base.y(), rainbow.y()), 0.0F, 1.0F);
+        float b = Math.clamp(Mth.lerp(amount, base.z(), rainbow.z()), 0.0F, 1.0F);
         float a = preserveAlpha ? base.w() : 1.0F;
         return new Vector4f(r, g, b, a);
     }
 
     private static int gamingeverything$blend(int base, int rainbow, float amount, boolean preserveAlpha) {
         int alpha = preserveAlpha ? ARGB.alpha(base) : 255;
-        int red = Mth.clamp(Math.round(ARGB.red(base) + (ARGB.red(rainbow) - ARGB.red(base)) * amount), 0, 255);
-        int green = Mth.clamp(Math.round(ARGB.green(base) + (ARGB.green(rainbow) - ARGB.green(base)) * amount), 0, 255);
-        int blue = Mth.clamp(Math.round(ARGB.blue(base) + (ARGB.blue(rainbow) - ARGB.blue(base)) * amount), 0, 255);
+        int red = Math.clamp(Math.round(ARGB.red(base) + (ARGB.red(rainbow) - ARGB.red(base)) * amount), 0, 255);
+        int green = Math.clamp(Math.round(ARGB.green(base) + (ARGB.green(rainbow) - ARGB.green(base)) * amount), 0, 255);
+        int blue = Math.clamp(Math.round(ARGB.blue(base) + (ARGB.blue(rainbow) - ARGB.blue(base)) * amount), 0, 255);
         return preserveAlpha ? ARGB.color(alpha, red, green, blue) : (red << 16) | (green << 8) | blue;
     }
 }

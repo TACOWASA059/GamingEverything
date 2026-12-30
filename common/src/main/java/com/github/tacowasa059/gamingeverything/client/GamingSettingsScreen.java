@@ -62,10 +62,10 @@ public final class GamingSettingsScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractRenderState(GuiGraphicsExtractor graphics) {
         graphics.centeredText(font, title, width / 2, height / 2 - 130,
                 RainbowColor.rgb(0.0F, GamingConfig.INSTANCE.guiSpeed));
-        super.extractRenderState(graphics, mouseX, mouseY, partialTick);
+        super.extractRenderState(graphics);
     }
 
     @Override

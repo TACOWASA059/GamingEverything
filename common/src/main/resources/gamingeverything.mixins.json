@@ -9,6 +9,7 @@
     "EnvironmentAttributeSystemMixin",
     "GlobalSettingsUniformMixin",
     "GuiMixin",
+    "RenderPipelinesMixin",
     "ScreenMixin"
   ],
   "injectors": {

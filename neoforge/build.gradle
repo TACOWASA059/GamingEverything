@@ -28,3 +28,8 @@ neoForge {
 dependencies {
     compileOnly project(':common')
 }
+
+// NeoForge replaces core/terrain.vsh with its own, so this loader ships a copy based on that one.
+tasks.matching { it.name in ['processResources', 'sourcesJar'] }.configureEach {
+    exclude { it.file.toPath().endsWith('common/src/main/resources/assets/minecraft/shaders/core/terrain.vsh') }
+}

@@ -11,8 +11,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin(Screen.class)
 public abstract class ScreenMixin {
     @Inject(method = "extractRenderState", at = @At("TAIL"))
-    private void gamingeverything$renderGamingScreenFrame(GuiGraphicsExtractor graphics, int mouseX, int mouseY,
-                                                           float partialTick, CallbackInfo ci) {
+    private void gamingeverything$renderGamingScreenFrame(GuiGraphicsExtractor graphics, CallbackInfo ci) {
         GamingGuiRenderer.renderScreenFrame(graphics);
     }
 }
